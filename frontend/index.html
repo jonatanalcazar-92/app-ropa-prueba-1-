@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tienda de ropa online estilo Shoppy Five con catálogo, carrito y backend API." />
+    <title>Shoppy Five Style Store</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Ir al inicio"><span class="brand-mark">S5</span><span>Shoppy Five</span></a>
+        <nav class="desktop-nav" aria-label="Principal"><a href="#drops">Drops</a><a href="#catalog">Catálogo</a><a href="#benefits">Beneficios</a></nav>
+        <div class="nav-actions"><button aria-label="Favoritos">♡</button><button aria-label="Carrito" class="cart-button">🛍 <span id="cart-count">0</span></button><button aria-label="Menú" class="mobile-menu">☰</button></div>
+      </header>
+
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">✦ Drop limitado primavera/verano</p>
+          <h1>Moda online rápida, visual y con vibra Shoppy Five.</h1>
+          <p class="hero-text">Un storefront de ropa listo para vender: catálogo filtrable, API de productos, carrito instantáneo y checkout simulado.</p>
+          <div class="hero-actions"><a class="primary-link" href="#catalog">Comprar ahora</a><a class="secondary-link" href="#drops">Ver tendencias</a></div>
+        </div>
+        <div class="hero-card" id="drops"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="Modelo con bolsas de compra" /><div class="floating-tag">-25% en looks completos</div></div>
+      </section>
+
+      <section class="benefits" id="benefits" aria-label="Beneficios">
+        <article><span class="benefit-icon">🚚</span><strong>Envío gratis +60€</strong><span>Entrega express en 24/48h.</span></article>
+        <article><span class="benefit-icon">⭐</span><strong>Looks curados</strong><span>Outfits listos por tendencia.</span></article>
+        <article><span class="benefit-icon">🛒</span><strong>Checkout simple</strong><span>Backend preparado para pedidos.</span></article>
+      </section>
+
+      <section class="catalog" id="catalog">
+        <div class="section-heading"><div><p class="eyebrow">☰ Catálogo conectado</p><h2>Compra por estilo</h2></div><p id="status">Cargando colección...</p></div>
+        <div class="toolbar">
+          <label class="searchbox">🔎<input id="search" placeholder="Buscar hoodie, satin, cargo..." /></label>
+          <select id="sort" aria-label="Ordenar productos"><option value="featured">Destacados</option><option value="price-asc">Precio menor</option><option value="price-desc">Precio mayor</option><option value="rating">Mejor valorados</option></select>
+        </div>
+        <div class="chips" id="chips" role="list" aria-label="Categorías"></div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <aside class="cart-panel" aria-label="Resumen del carrito">
+        <h2>Tu bolsa</h2>
+        <div id="cart-lines"><p>Añade prendas para ver el resumen.</p></div>
+        <div class="cart-total"><span>Subtotal</span><strong id="subtotal">0.00€</strong></div>
+        <div class="cart-total"><span>Envío</span><strong id="shipping">Gratis</strong></div>
+        <div class="cart-total grand"><span>Total</span><strong id="total">0.00€</strong></div>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

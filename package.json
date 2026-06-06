@@ -1,0 +1,13 @@
+{
+  "name": "shoppy-five-style-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda de ropa online full-stack estilo Shoppy Five.",
+  "type": "module",
+  "scripts": {
+    "dev": "node backend/src/server.js",
+    "start": "node backend/src/server.js",
+    "build": "node scripts/build.js",
+    "test": "node --test backend/test/*.test.js"
+  }
+}
